@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+    <nav>
+   
+
+
+        <li> <a href=".index.html">Inicio</a></li> <!-- el a href hace que se pueda usar la palabra como enlace-->
+        <li> <a href=".index.html">Inicio</a></li>
+        <li> <a href=".index.html">Inicio</a></li>
+        <li> <a href=".index.html">Inicio</a></li>
+        <li> <a href=".index.html">Inicio</a></li>
+
+    </nav>
+
+<hr>
+<h1>Formularios</h1>
+    <form action="#" method="form">     <!--hacer formularios, el action es obligatorio, este manda el formulario a un lugar(habria que poner un enlace), en el method se usa o el get o post-->
+        <!--aqui iran todos los campos del formulario, en el action se pondra la pagina para enviar los datos-->
+       <p>
+       <label for="name">Nombre:</label><!--el for es un atributo obligatorio-->
+        <input type="text" id="name" name="Nombre" placeholder="inserta tu nombre" required><!--el atributo que se usa (en este caso name) enviara la info a un server--><!--tipo text es uno de varios tipos-->
+        <!--el placeholder es para poner un texto preventivo--><!--el name sirve para enviar la info a una base de datos-->
+        </p>
+        <p>
+        <label for="apellido"> Apellidos</label>
+        <input type="text" id="apellido" name="Apellidos" placeholder="inserta tu apellido">
+        </p>
+        <p>
+            <label for="email">Correo :</label><!--comando para mandar correo-->
+            <input type="email" name="email" id="email" placeholder="tumadre@gmail.com">
+
+        </p>
+        <p>
+            <label for="contraseña">contraseña :</label>
+            <input type="password" name="password" id="password">
+
+        </p>
+        <p>
+            <label for="comentario">comentario</label>
+            <textarea name="comentario" id="comentario" rows="10" cols="60"></textarea><!--para poner  una caja de texto, rows para controlar filas cols para columnas-->
+
+        </p>
+        <input type="submit" value="Envia"><!--comando para enviar-->
+        <input type="reset" value="Borrar formulario"><!--resetear formulario, comando-->
+
+    </form>
+    <hr>
+    <button> <a href="./registro.html">Ir a formulario de registro</a></button><!--el comando button hace-->
+
+
+
+
+
+
+    <h1>Otro formulario</h1>
+    <form action="#" >
+        <fieldset></fieldset>
+            <p>
+                <label for="nombre">Nombre</LAbel>
+                <input type="text" name="nombre" id="nombre">   
+            </p>
+            <p>
+                <label for="apellido">apellido</label> 
+                <input type="text" name="apellido" id="apellido">
+            </p>
+            <p>
+            <label for="color">color</label> <!--para introducir colores-->
+            <input type="color" name="color" id="color">
+            </p>
+            <label for="date">fecha</label>
+            <input type="date" name="fecha" id="fecha" max="2025-01-01"><!--el max para poder poner un limite, si se ponen fechas como si fuera un sistema estadounidense-->
+            <p>
+                <select name="curso" id="curso">
+                    <option value="">Selecciona tu curso</option>
+                    <optgroup label="DAM">
+                          <option value="1dam">1ºSMR</option>
+                         <option value="2dam">2ºSMR</option>
+                    </optgroup>
+                </select>
+            </p>
+            <p>
+            <label for="telefono">Telefono</label>
+            <input type="tel" name="Telefono" id="Telefono" placeholder="introduce tu numero de telefono" pattern="[0-9](9)" maxlength="9"><!--el pattern es para poder introducir solo numeros, el parentesis es para indicar el limite de numeros que se quieren introducir-->
+            </p>
+            <p>
+                <p>has estudiado antes programacion?</p>
+                <input type="radio" name="estudios" id="si" value="si"> <!--para poder poner cuadros con el label, el value sera el valor del resultado mostrado del servidor, el name ha de ser el mismo para marcar solo una opcion-->
+                <label for="Si">Si</label><br>
+                <input type="radio" name="estudios" id="no" value="no"> <!--para poder poner cuadros con el label-->
+                <label for="no">no</label><br>
+            </p>
+            <p>
+                <p>profe favorito?</p>
+                <input type="radio" name="profesor" id="angel" value="el señor angel"> <!--para poder poner cuadros con el label, el value sera el valor del resultado mostrado del servidor-->
+                <label for="Angel">Angel</label><br> <!--para ponerlo en lista el br-->
+                <input type="radio" name="profesor" id="Alberto" value=" el señorAlberto"> <!--para poder poner cuadros con el label-->
+                <label for="Alberto">Alberto</label><br>
+            </p>
+            <p>
+                <p>modulos favorito?</p>
+            <input type="checkbox" name="modulos favorito?" id="LSGM" value="modulo"><!--para poder poner esto en cuadraditos seleccionables-->
+            <label for="modulo">LMSG</label>
+            <input type="checkbox" name="modulos favorito?" id="prog" value="prog">
+            <label for="prog">prog</label>
+            </p>
+            <p>
+                <input type="file" name="archivo" id="archivo" accept=".pdf"><!--el accept es para aceptar solo un determinado formato de archivo-->
+                <label for="archivo">Sube un archivo</label>
+            </p>
+            <p>
+                <input type="checkbox" name="modulos favorito?" id="terminos" value="terminos" required> <!---el required es para poder obligar a la gente a rellenar un campo-->
+                <label for="terminos">Acepto los terminos y condiciones</label>
+
+
+            </p>
+
+    </form>
+
+
+
+</body>
+</html>
+
+
+
+
+<!--aprender a usar los indices y lo de las urls en  youtube para que aparezcan en la pagina web-->
